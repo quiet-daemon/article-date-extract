@@ -7,7 +7,7 @@
 About
 =====
 
-articleDateExtract (Article Date Extract) is a simple open source Python module which is an extension of the [articleDateExtracor](https://pypi.org/project/articleDateExtractor/), built and maintained by [Krishna Kishore](https://webruster.tk), that automatically detects, extracts and normalizes the publication date of an online article or blog post.
+articleDateExtract (Article Date Extract) is a simple open source Python module which is an extension of the [articleDateExtract](https://pypi.org/project/articleDateExtract/), built and maintained by [Krishna Kishore](https://krishnakishore.co.in), that automatically detects, extracts and normalizes the publication date of an online article or blog post.
 
 ## Feature
 
