@@ -1,0 +1,27 @@
+name: Wrong or missing date
+description: A page gives the wrong date, or none
+labels: [extraction]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: URL of the page
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: The correct date, and where you see it
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output of `article-date-extract --format explain URL`
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Output of `article-date-extract --version`
